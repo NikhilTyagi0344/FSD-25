@@ -191,7 +191,7 @@ export function HomePage() {
                 onSubmit={handleSearchSubmit}
                 className="card-surface p-2.5 grid grid-cols-1 sm:grid-cols-12 gap-2 shadow-lg"
               >
-                <div className="sm:col-span-5 flex items-center gap-2 px-3">
+                <div className="sm:col-span-4 flex items-center gap-2 px-3">
                   <Search size={18} className="text-slate-400 shrink-0" />
                   <input
                     type="text"
@@ -217,7 +217,7 @@ export function HomePage() {
                     ))}
                   </select>
                 </div>
-                <div className="sm:col-span-2 flex items-center px-2 sm:border-l border-slate-200 dark:border-slate-700">
+                <div className="sm:col-span-3 flex items-center px-2 sm:border-l border-slate-200 dark:border-slate-700">
                   <select
                     value={category}
                     onChange={(e) => setCategory(e.target.value)}

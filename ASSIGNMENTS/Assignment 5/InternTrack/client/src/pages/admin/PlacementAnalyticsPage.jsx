@@ -6,6 +6,7 @@ import {
   BarChart,
   CartesianGrid,
   Cell,
+  Legend,
   Pie,
   PieChart,
   ResponsiveContainer,
@@ -92,7 +93,7 @@ export function PlacementAnalyticsPage() {
 
         <section className="card-surface p-6">
           <h2 className="font-heading font-bold text-lg mb-4">Application Status Distribution</h2>
-          <div className="h-64">
+          <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
               <PieChart>
                 <Pie
@@ -100,15 +101,17 @@ export function PlacementAnalyticsPage() {
                   dataKey="count"
                   nameKey="status"
                   cx="50%"
-                  cy="50%"
-                  outerRadius={88}
-                  label={({ status, count }) => `${status} (${count})`}
+                  cy="44%"
+                  innerRadius={38}
+                  outerRadius={72}
+                  paddingAngle={2}
                 >
                   {(analytics?.statusDistribution || []).map((entry, idx) => (
                     <Cell key={entry.status} fill={PIE_COLORS[idx % PIE_COLORS.length]} />
                   ))}
                 </Pie>
                 <Tooltip />
+                <Legend verticalAlign="bottom" wrapperStyle={{ fontSize: '12px' }} />
               </PieChart>
             </ResponsiveContainer>
           </div>

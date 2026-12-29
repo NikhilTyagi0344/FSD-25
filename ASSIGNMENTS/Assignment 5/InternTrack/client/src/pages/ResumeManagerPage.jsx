@@ -148,7 +148,7 @@ export function ResumeManagerPage() {
       <div className="p-4 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800 flex items-center gap-3 text-xs text-blue-900 dark:text-cyan-200">
         <ShieldCheck size={18} className="text-blue-600 shrink-0" />
         <span>
-          Resumes are validated by PDF signature (`%PDF-`) and protected against unauthorized public URL access.
+          Resumes are validated by PDF signature (<code className="font-mono font-semibold">%PDF-</code>) and protected against unauthorized public URL access.
         </span>
       </div>
 

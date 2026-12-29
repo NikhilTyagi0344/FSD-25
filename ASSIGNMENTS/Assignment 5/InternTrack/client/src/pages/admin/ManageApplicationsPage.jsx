@@ -67,7 +67,7 @@ export function ManageApplicationsPage() {
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2.5">
+        <div className="flex flex-wrap lg:flex-nowrap items-center gap-2.5 shrink-0">
           <div className="relative">
             <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
@@ -75,10 +75,10 @@ export function ManageApplicationsPage() {
               value={q}
               onChange={(e) => setQ(e.target.value)}
               placeholder="Student, roll, role..."
-              className="input-field !pl-9 text-sm !w-56"
+              className="input-field !pl-9 text-sm !w-52"
             />
           </div>
-          <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} className="input-field text-sm !w-44">
+          <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} className="input-field text-sm !w-40">
             <option value="">All Statuses</option>
             {['Applied', ...REVIEW_STATUSES, 'Interview Scheduled', 'Withdrawn'].map((st) => (
               <option key={st} value={st}>{st}</option>
@@ -86,7 +86,7 @@ export function ManageApplicationsPage() {
           </select>
           <a
             href="/api/admin/export/applications.csv"
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold whitespace-nowrap"
           >
             <Download size={15} /> Export CSV
           </a>
@@ -128,7 +128,7 @@ export function ManageApplicationsPage() {
                     <button
                       type="button"
                       onClick={() => openCandidateResume(app)}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-cyan-300 text-xs font-semibold cursor-pointer"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950 text-blue-700 dark:text-cyan-300 text-xs font-semibold whitespace-nowrap cursor-pointer"
                     >
                       <Eye size={13} /> View PDF
                     </button>
