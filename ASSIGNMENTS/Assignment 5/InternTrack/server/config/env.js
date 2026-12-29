@@ -43,4 +43,5 @@ export const env = {
   },
   ADMIN_EMAIL: process.env.ADMIN_EMAIL || 'admin@interntrack.edu',
   ADMIN_PASSWORD: process.env.ADMIN_PASSWORD || '',
+  AUTO_SEED_IF_EMPTY: (process.env.AUTO_SEED_IF_EMPTY || 'false').toLowerCase() === 'true',
 };

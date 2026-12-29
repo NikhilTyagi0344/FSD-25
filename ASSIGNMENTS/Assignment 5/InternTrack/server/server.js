@@ -1,6 +1,8 @@
 import { createApp } from './app.js';
 import { connectDatabase, disconnectDatabase } from './config/db.js';
 import { env } from './config/env.js';
+import { Opportunity } from './models/Opportunity.js';
+import { runSeed } from './seeds/seed.js';
 
 let server = null;
 
@@ -13,6 +15,15 @@ async function startServer() {
     server = app.listen(env.PORT, '0.0.0.0', () => {
       console.log(`[InternTrack] Server listening on http://0.0.0.0:${env.PORT}`);
     });
+
+    // Non-destructive initial seed for fresh cloud databases when explicitly opted in
+    if (env.AUTO_SEED_IF_EMPTY) {
+      const existingCount = await Opportunity.countDocuments();
+      if (existingCount === 0) {
+        console.log('[InternTrack] Empty database detected; running idempotent demo seed...');
+        await runSeed();
+      }
+    }
   } catch (error) {
     console.error('[InternTrack] Startup failure:', error.message);
     process.exit(1);
