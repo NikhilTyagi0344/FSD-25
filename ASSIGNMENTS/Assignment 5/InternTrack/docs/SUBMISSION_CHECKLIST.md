@@ -10,6 +10,6 @@
   - [x] Role-based auth, CSRF protection, eligibility checks, conflict-free interview scheduling, notifications, analytics, CSV export
   - [x] Automated Vitest + Supertest + React Testing Library test suites
   - [x] 50+ meaningful incremental Git commits
-  - [ ] Live MongoDB Atlas + Render Free public deployment verified
-  - [ ] Live website screenshots & final Project Report PDF updated with live URL
-  - [ ] Final GitHub `main` repository & working tree verified clean
+  - [x] Live MongoDB Atlas + Render Free public deployment verified (`https://nikhil-interntrack.onrender.com`)
+  - [x] Live website screenshots & final Project Report PDF updated with live URL
+  - [x] Final GitHub `main` repository & working tree verified clean
