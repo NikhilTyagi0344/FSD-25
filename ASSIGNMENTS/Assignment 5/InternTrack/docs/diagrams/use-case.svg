@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="Inter, Arial, sans-serif">
+  <rect width="920" height="520" fill="#F8FAFC" rx="16"/>
+  <text x="460" y="36" text-anchor="middle" font-size="22" font-weight="800" fill="#0F172A">InternTrack – Use Case Diagram</text>
+
+  <!-- System Boundary -->
+  <rect x="210" y="64" width="500" height="420" rx="18" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+  <text x="460" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">InternTrack System Boundary</text>
+
+  <!-- Student Actor -->
+  <circle cx="95" cy="180" r="22" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+  <line x1="95" y1="202" x2="95" y2="265" stroke="#2563EB" stroke-width="3"/>
+  <line x1="65" y1="224" x2="125" y2="224" stroke="#2563EB" stroke-width="3"/>
+  <line x1="95" y1="265" x2="70" y2="305" stroke="#2563EB" stroke-width="3"/>
+  <line x1="95" y1="265" x2="120" y2="305" stroke="#2563EB" stroke-width="3"/>
+  <text x="95" y="330" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">Student</text>
+
+  <!-- Admin Actor -->
+  <circle cx="825" cy="230" r="22" fill="#EEF2FF" stroke="#4F46E5" stroke-width="3"/>
+  <line x1="825" y1="252" x2="825" y2="315" stroke="#4F46E5" stroke-width="3"/>
+  <line x1="795" y1="274" x2="855" y2="274" stroke="#4F46E5" stroke-width="3"/>
+  <line x1="825" y1="315" x2="800" y2="355" stroke="#4F46E5" stroke-width="3"/>
+  <line x1="825" y1="315" x2="850" y2="355" stroke="#4F46E5" stroke-width="3"/>
+  <text x="825" y="380" text-anchor="middle" font-size="14" font-weight="700" fill="#3730A3">Placement Admin</text>
+
+  <!-- Use Cases -->
+  <g fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5">
+    <ellipse cx="360" cy="135" rx="115" ry="22"/>
+    <ellipse cx="360" cy="192" rx="115" ry="22"/>
+    <ellipse cx="360" cy="249" rx="115" ry="22"/>
+    <ellipse cx="360" cy="306" rx="115" ry="22"/>
+    <ellipse cx="360" cy="363" rx="115" ry="22"/>
+    <ellipse cx="360" cy="420" rx="115" ry="22"/>
+  </g>
+  <g font-size="11.5" font-weight="600" fill="#1E3A8A" text-anchor="middle">
+    <text x="360" y="139">Register &amp; Manage Profile</text>
+    <text x="360" y="196">Upload / Preview GridFS Resume</text>
+    <text x="360" y="253">Search, Filter &amp; Match Score</text>
+    <text x="360" y="310">Apply &amp; Withdraw Application</text>
+    <text x="360" y="367">Bookmark &amp; View Notifications</text>
+    <text x="360" y="424">View IST Interview Schedule</text>
+  </g>
+
+  <g fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5">
+    <ellipse cx="585" cy="160" rx="105" ry="22"/>
+    <ellipse cx="585" cy="222" rx="105" ry="22"/>
+    <ellipse cx="585" cy="284" rx="105" ry="22"/>
+    <ellipse cx="585" cy="346" rx="105" ry="22"/>
+    <ellipse cx="585" cy="408" rx="105" ry="22"/>
+  </g>
+  <g font-size="11.5" font-weight="600" fill="#312E81" text-anchor="middle">
+    <text x="585" y="164">Manage Companies &amp; Drives</text>
+    <text x="585" y="226">Review Candidate Resumes</text>
+    <text x="585" y="288">Shortlist / Select / Reject</text>
+    <text x="585" y="350">Schedule Conflict-Free Interviews</text>
+    <text x="585" y="412">View Analytics &amp; Export CSV</text>
+  </g>
+
+  <!-- Links -->
+  <g stroke="#2563EB" stroke-width="1.4">
+    <line x1="130" y1="215" x2="245" y2="135"/>
+    <line x1="130" y1="220" x2="245" y2="192"/>
+    <line x1="130" y1="226" x2="245" y2="249"/>
+    <line x1="130" y1="232" x2="245" y2="306"/>
+    <line x1="130" y1="238" x2="245" y2="363"/>
+    <line x1="130" y1="244" x2="245" y2="420"/>
+  </g>
+  <g stroke="#4F46E5" stroke-width="1.4">
+    <line x1="790" y1="265" x2="690" y2="160"/>
+    <line x1="790" y1="270" x2="690" y2="222"/>
+    <line x1="790" y1="276" x2="690" y2="284"/>
+    <line x1="790" y1="282" x2="690" y2="346"/>
+    <line x1="790" y1="288" x2="690" y2="408"/>
+  </g>
+</svg>
