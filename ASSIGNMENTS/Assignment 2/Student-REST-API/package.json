@@ -1,0 +1,22 @@
+{
+  "name": "student-rest-api",
+  "version": "1.0.0",
+  "description": "Assignment 2 - RESTful API with CRUD Operations and Student Management Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "rest-api",
+    "crud",
+    "express",
+    "mongodb",
+    "mongoose"
+  ],
+  "author": "Nikhil Tyagi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
